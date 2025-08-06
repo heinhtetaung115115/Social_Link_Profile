@@ -1,0 +1,82 @@
+body {
+     font-family: "Inter", sans-serif;
+     box-sizing: border-box;
+background-color: hsl(0, 0%, 8%);
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+}
+
+.box {
+    display: flex; 
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: hsl(0, 0%, 12%);
+    border-radius: 15px;
+    padding: 20px 25px;
+}
+
+img {
+    border-radius: 50%;
+    height: 80px;
+    width: 80px;
+}
+
+a {
+    width: 100%; /* Makes all <a> elements same width as their parent */
+    box-sizing: border-box; /* Ensures padding doesn't increase width */
+    text-align: center; /* Centers the text */
+    margin: 10px 0;
+    padding: 10px 20px;
+    border-radius: 10px;
+    background-color: hsl(0, 0%, 20%);
+    color: white;
+    display: block;
+    text-decoration: none;
+}
+
+p {
+    color: white;
+    font-size: 14px;
+    margin: 25px 0px;
+}
+
+h2 {
+    color: hsl(75, 94%, 57%);
+    margin:0% auto;
+    font-size: 14px;
+}
+
+h1 {
+    margin-bottom: 3px;
+    font-size: 20px;
+    color: white;
+}
+
+a:hover {
+    background-color: hsl(75, 94%, 57%);
+    color: hsl(0, 0%, 20%);
+}
+
+@media (min-width:1440px) {
+    .box {
+       min-width: 400px;
+       height: 550px;
+    }
+
+    a,p {
+        font-size: 1.2em;
+    }
+h1 {
+    font-size: 1.6em;
+}
+    img {
+
+    height: 90px;
+    width: 90px;
+}
+
+
+}
